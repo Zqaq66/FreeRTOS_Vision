@@ -1,6 +1,6 @@
-# FreeRTOS_Vision
+# badminton-pickup-robot
 
-基于 STM32F407 + FreeRTOS 的麦克纳姆轮机器人运动控制系统。支持 PS2 手柄控制、手机 APP 控制、视觉自动导航三种模式。
+🎯 **羽毛球自动拾取机器人**：基于 STM32F407 + FreeRTOS 的麦克纳姆轮全向移动底盘，通过视觉识别自动寻球并拾取羽毛球。支持视觉自动导航、PS2 手柄控制、手机 APP 控制三种模式。
 
 ## 硬件平台
 
@@ -46,7 +46,7 @@
 ## 目录结构
 
 ```
-FreeRTOS_Vision/
+badminton-pickup-robot/
 ├── Core/                   # STM32CubeMX 生成的内核文件
 │   ├── Inc/                # 头文件 (FreeRTOSConfig, main, gpio, spi 等)
 │   └── Src/                # 源文件 (main, freertos, 中断服务等)
